@@ -1,0 +1,1 @@
+Tääl on tämmöne ala palkki siks ku laitoin sen sinne
